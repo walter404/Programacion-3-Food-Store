@@ -1,0 +1,27 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+h1{
+    margin: 0;
+    padding: 15px;
+    background-color: #05b008;
+    color: white;
+    display: inline-block;
+}
+
+#logoutButton{
+    float: right;
+    margin: 15px;
+    padding: 8px 15px;
+    border: none;
+    background-color: #dc3545;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#logoutButton:hover{
+    background-color: #b02a37;
+}

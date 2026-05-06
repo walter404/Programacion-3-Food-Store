@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="./cart.css">
+  <title>Food Store – Carrito</title>
+
+</head>
+<body>
+  <header>
+    <h1>🛒 Mi Carrito</h1>
+    <button class="btn-back" id="btnVolver">← Seguir comprando</button>
+  </header>
+
+  <main>
+    <h2>Productos seleccionados</h2>
+    <div id="cartContainer"></div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <button class="btn-vaciar" id="btnVaciar">🗑 Vaciar carrito</button>
+      <div>
+        <span class="total-label">Total: </span>
+        <span class="total-valor" id="totalValor">$0</span>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="./cart.ts"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+:root{
+    --color-primario: #ff6347; 
+    --color-fondo: #f0f0f0; 
+    --color-texto: #333; 
+    --color-blanco: #fff; 
+    --color-borde: #ddd; 
+    --color-focus: #ff4500; 
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: var(--color-fondo);
+  color: var(--color-texto);
+}
+
+header {
+  background: var(--color-primario);
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h1 {
+  font-size: 1.4rem;
+}
+.btn-back {
+  background: white;
+  color: var(--color-primario);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.btn-back:hover {
+  background: #fde;
+}
+
+main {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+h2 {
+  margin-bottom: 1.5rem;
+  color: var(--color-primario);
+}
+
+.cart-empty {
+  text-align: center;
+  color: #888;
+  margin-top: 3rem;
+  font-size: 1.1rem;
+}
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+.cart-table thead {
+  background: var(--color-primario);
+  color: white;
+}
+.cart-table th,
+.cart-table td {
+  padding: 0.9rem 1rem;
+  text-align: left;
+}
+.cart-table tbody tr:nth-child(even) {
+  background: #fafafa;
+}
+.cart-table td.subtotal {
+  color: #27ae60;
+  font-weight: bold;
+}
+
+.qty-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.qty-btn {
+  background: var(--color-primario);
+  color: white;
+  border: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.qty-btn:hover {
+  background: var(--color-focus);
+}
+.btn-eliminar {
+  background: none;
+  border: none;
+  color: var(--color-primario);
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+.btn-eliminar:hover {
+  color: var(--color-focus)
+}
+
+.cart-footer {
+  margin-top: 1.5rem;
+  text-align: right;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.btn-vaciar {
+  background: #ecf0f1;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+.btn-vaciar:hover {
+  background: #ddd;
+}
+.total-label {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+.total-valor {
+  color: #27ae60;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
