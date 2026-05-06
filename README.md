@@ -33,8 +33,8 @@ Food Store es una tienda de comidas online que implementa un sistema completo de
 ### 1. Clonar el repositorio
 
 ```bash
-git clone 
-cd Evaluacion 1- Programacion 3 - Food Store
+git clone https://github.com/walter404/Programacion-3-Food-Store.git
+cd Programacion-3-Food-Store
 ```
 
 ### 2. Instalar dependencias
